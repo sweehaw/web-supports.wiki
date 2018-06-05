@@ -1,9 +1,15 @@
 ## New
 Add Dynamodb appender
 
-***
+application.properties
 ```
-<appender name="DYNAMODB" class="com.rh.tools.MyDynamoDBLogbackAppender">
+secretKey=
+accessKey=
+```
+
+logback.xml
+```
+<appender name="dynamodb" class="io.github.sweehaw.websuppports.appender.MyDynamoDBLogbackAppender">
     <dynamodbCredentialFilePath>application.properties</dynamodbCredentialFilePath>
     <dynamodbEndpoint>dynamodb.xxx.amazonaws.com</dynamodbEndpoint>
     <outputTableName>tableName</outputTableName>
