@@ -4,11 +4,11 @@ Add Dynamodb appender
 ***
 ```
 <appender name="DYNAMODB" class="com.rh.tools.MyDynamoDBLogbackAppender">
-    <dynamodbCredentialFilePath>${dynamodbCredentialFilePath}</dynamodbCredentialFilePath>
-    <dynamodbEndpoint>${dynamodbEndpoint}</dynamodbEndpoint>
-    <outputTableName>${dynamodbOutputTableName}</outputTableName>
-    <instanceName>${dynamodbInstanceName}</instanceName>
-    <maxQueueSize>${dynamodbMaxQueueSize}}</maxQueueSize>
+    <dynamodbCredentialFilePath>application.properties</dynamodbCredentialFilePath>
+    <dynamodbEndpoint>dynamodb.xxx.amazonaws.com</dynamodbEndpoint>
+    <outputTableName>tableName</outputTableName>
+    <instanceName>instanceName</instanceName>
+    <maxQueueSize>999</maxQueueSize>
 
     <layout class="ch.qos.logback.classic.PatternLayout">
         <pattern>%m%n</pattern>
