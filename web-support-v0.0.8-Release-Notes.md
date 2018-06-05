@@ -2,7 +2,6 @@
 Add Dynamodb appender
 
 `<appender name="DYNAMODB" class="com.rh.tools.MyDynamoDBLogbackAppender">`
-
     `<dynamodbCredentialFilePath>${dynamodbCredentialFilePath}</dynamodbCredentialFilePath>`
     `<dynamodbEndpoint>${dynamodbEndpoint}</dynamodbEndpoint>`
     `<outputTableName>${dynamodbOutputTableName}</outputTableName>`
