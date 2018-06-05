@@ -1,6 +1,7 @@
 ## New
 Add Dynamodb appender
 
+pom.xml
 ```
 <dependency>
     <groupId>io.github.sweehaw</groupId>
