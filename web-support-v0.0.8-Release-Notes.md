@@ -9,7 +9,7 @@ accessKey=
 
 logback.xml
 ```
-<appender name="dynamodb" class="io.github.sweehaw.websuppports.appender.MyDynamoDBLogbackAppender">
+<appender name="dynamodb" class="io.github.sweehaw.websupports.appender.DynamoDbLogbackAppender">
     <dynamodbCredentialFilePath>application.properties</dynamodbCredentialFilePath>
     <dynamodbEndpoint>dynamodb.xxx.amazonaws.com</dynamodbEndpoint>
     <outputTableName>tableName</outputTableName>
