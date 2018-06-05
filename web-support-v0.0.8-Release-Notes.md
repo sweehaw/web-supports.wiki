@@ -1,6 +1,14 @@
 ## New
 Add Dynamodb appender
 
+```
+<dependency>
+    <groupId>io.github.sweehaw</groupId>
+    <artifactId>web-supports</artifactId>
+    <version>0.0.8</version>
+</dependency>
+```
+
 application.properties
 ```
 secretKey=
