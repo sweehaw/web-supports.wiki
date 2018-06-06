@@ -1,12 +1,15 @@
-## New
-Add Dynamodb appender
+## Update DynamoDbLogbackAppender
+update the filed name becoz the field name are too long.
+* filePath
+* endPoint
+* tableName
 
 pom.xml
 ```
 <dependency>
     <groupId>io.github.sweehaw</groupId>
     <artifactId>web-supports</artifactId>
-    <version>0.0.8</version>
+    <version>0.0.9</version>
 </dependency>
 ```
 
@@ -19,9 +22,9 @@ accessKey=
 logback.xml
 ```
 <appender name="dynamodb" class="io.github.sweehaw.websupports.appender.DynamoDbLogbackAppender">
-    <dynamodbCredentialFilePath>application.properties</dynamodbCredentialFilePath>
-    <dynamodbEndpoint>dynamodb.xxx.amazonaws.com</dynamodbEndpoint>
-    <outputTableName>tableName</outputTableName>
+    <filePath>application.properties</filePath>
+    <endPoint>dynamodb.xxx.amazonaws.com</endPoint>
+    <tableName>tableName</tableName>
     <instanceName>instanceName</instanceName>
     <maxQueueSize>999</maxQueueSize>
 
