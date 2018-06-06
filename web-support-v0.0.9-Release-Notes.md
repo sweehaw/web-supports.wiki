@@ -1,8 +1,9 @@
 ## Update DynamoDbLogbackAppender
 update the filed name becoz the field name are too long.
-* filePath
-* endPoint
-* tableName
+* dynamodbCredentialFilePath -> filePath
+* dynamodbEndpoint -> endPoint
+* outputTableName -> tableName
+
 
 pom.xml
 ```
