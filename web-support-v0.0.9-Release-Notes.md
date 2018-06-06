@@ -4,7 +4,7 @@ update the filed name becoz the field name are too long.
 * dynamodbEndpoint -> endPoint
 * outputTableName -> tableName
 
-
+## Get Start
 pom.xml
 ```
 <dependency>
