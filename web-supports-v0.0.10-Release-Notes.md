@@ -1,5 +1,6 @@
 ## Change Amazonaws library
 exclude com.amazonaws.aws-java-sdk
+
 include com.amazonaws.aws-java-sdk-dynamodb
 
 ## Get Start
