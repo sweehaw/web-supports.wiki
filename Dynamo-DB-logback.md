@@ -1,10 +1,11 @@
 ## Get Start
 pom.xml
 ```
+<!--version 0.0.12 or higher-->
 <dependency>
     <groupId>io.github.sweehaw</groupId>
     <artifactId>web-supports</artifactId>
-    <version>0.0.11</version><!--0.0.11 or higher-->
+    <version>0.0.12</version>
 </dependency>
 ```
 
